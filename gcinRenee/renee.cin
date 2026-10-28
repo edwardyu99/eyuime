@@ -52,7 +52,7 @@ billy  余寶至
 donald 余殿軍
 yues   余氏
 eyuime 余氏輸入法
-vers   版本：二０二六年十月一日
+vers   版本：二０二六年十月二十八日
 right  ☆版權所有，不得翻印☆
 bt     不
 ch     長
@@ -3169,17 +3169,17 @@ fui    晦
 fui    誨
 fui    喙
 fuk    複
-fuk    復
-fuk    服
 fuk    福
 fuk    幅
-fuk    伏
 fuk    覆
 fuk    腹
+fuk    復
+fuk    服
+fuk    伏
 fuk    輻
-fuk    馥
 fuk    茯
 fuk    袱
+fuk    馥
 fuk    匐
 fuk    蝠
 fun    分
@@ -4278,8 +4278,8 @@ hao    吼
 hao    烤
 hao    拷
 hao    哮
-hap    恰
 hap    合
+hap    恰
 hap    挾
 hap    峽
 hap    狹
@@ -7036,8 +7036,8 @@ loi    耒
 loi    賚
 loi    睞
 lok    落
-lok    洛
 lok    樂
+lok    洛
 lok    絡
 lok    諾
 lok    駱
@@ -12970,8 +12970,8 @@ duc    毒
 duc    黷
 duc    牘
 duc    犢
-fuc    復
 fuc    服
+fuc    復
 fuc    伏
 fuc    茯
 fuc    袱
@@ -84932,6 +84932,7 @@ fuktou 腹肚
 fuktwg 腹痛
 fukue  夫權
 fukup  呼吸
+fukwah 幅畫
 fukwen 腹溫
 fukwo  福和
 fukwon 蝠王
@@ -93174,7 +93175,7 @@ hahlan 夏蘭
 hahlaw 夏蘿
 hahlee 夏利
 hahleu 夏糧
-hahlic 夏歷
+hahlic 夏曆
 hahlig 夏令
 hahlou 夏魯
 hahlue 夏聯
@@ -97222,6 +97223,7 @@ honfog 韓方
 honfon 看房
 honft  看法
 honfu  寒苦
+honfuc 漢服
 honfuc 韓服
 honfug 看風
 honfug 寒風
@@ -100228,6 +100230,7 @@ jaulaw 走漏
 jauley 走離
 jauliu 奏了
 jauloi 走來
+jaulok 奏樂
 jaulon 走廊
 jauloz 走路
 jauluk 週六
@@ -109071,7 +109074,6 @@ kimyen 鈐印
 kimyeu 黔陽
 kina   奇那
 kingu  奇偶
-kinhac 掮客
 kion   奇案
 kiong  奇昂
 kipik  奇僻
@@ -111298,6 +111300,7 @@ kxyu   Ｋ菸
 kyghak 頃刻
 kynciw 腱鞘
 kyngyg 虔敬
+kynhac 掮客
 kynjia 腱子
 kynmok 腱膜
 kynpoh 虔婆
@@ -113154,7 +113157,7 @@ licbey 力臂
 licbo  力保
 licbok 力搏
 licbt  力不
-licbue 歷本
+licbue 曆本
 licbuy 歷輩
 liccee 力持
 licceo 力倡
@@ -114743,7 +114746,7 @@ lonsyg 狼性
 lontau 浪頭
 lontau 榔頭
 lonten 狼吞
-lontiu 莨苕
+lontew 莨苕
 lontoe 浪濤
 lontog 郎湯
 lontoi 晾台
@@ -125524,7 +125527,6 @@ pasz   怕是
 pata   怕他
 patag  怕疼
 patau  怕頭
-paucup 裒輯
 pawor  趴窩
 pawui  怕會
 payan  怕人
@@ -126985,6 +126987,7 @@ pouyup 抱入
 pouyyg 泡影
 powah  普華
 poway  鋪位
+powcup 裒輯
 powen  鋪勻
 powuh  鋪回
 powuz  鋪戶
@@ -135046,6 +135049,7 @@ suhoy  書海
 suhpa  誰怕
 suhsz  誰是
 suhui  輸去
+suhuq  誰？
 suhut  輸血
 suhwui 誰會
 suhya  誰也
@@ -138266,6 +138270,7 @@ tewgyn 條件
 tewhen 條痕
 tewjia 條子
 tewjon 條狀
+tewkai 苕溪
 tewlay 條例
 tewley 條理
 tewlig 條令
@@ -138274,9 +138279,11 @@ tewmah 條碼
 tewman 條文
 tewmen 條紋
 tewmuk 條目
+tewnin 髫年
 tewon  條案
 tewsek 條石
 tewsze 條施
+tewtew 迢迢
 tewtin 條田
 tewton 蜩螗
 tewyau 條有
@@ -139131,19 +139138,16 @@ tiuhea 挑起
 tiujYn 挑戰
 tiujau 挑走
 tiujg  挑中
-tiukai 苕溪
 tiukee 挑記
 tiuko  挑高
 tiumie 挑賣
 tiumng 挑明
 tiumo  挑毛
-tiunin 髫年
 tiuseh 挑射
 tiusic 挑食
 tiusue 挑選
 tiusui 挑水
 tiutik 挑剔
-tiutiu 迢迢
 tiuyen 挑釁
 tiwah  太華
 tiwai  太為
@@ -143743,7 +143747,7 @@ wonlap 黃蠟
 wonlay 往例
 wonlee 王李
 wonleu 皇糧
-wonlic 皇歷
+wonlic 皇曆
 wonlim 黃臉
 wonlmg 黃龍
 wonlng 王陵
@@ -144301,7 +144305,7 @@ wuhkuy 回拒
 wuhkwo 回國
 wuhlau 回流
 wuhlay 回禮
-wuhlic 回歷
+wuhlic 回曆
 wuhliu 回了
 wuhlmg 回籠
 wuhloi 回來
@@ -145462,7 +145466,7 @@ yatkwu 逸群
 yatlap 日立
 yatlau 溢流
 yatley 日理
-yatlic 日歷
+yatlic 日曆
 yatlmg 日龍
 yatloi 日來
 yatlok 日落
@@ -147430,7 +147434,7 @@ yeulau 洋流
 yeulaw 楊羅
 yeulee 讓利
 yeulee 洋李
-yeulic 陽歷
+yeulic 陽曆
 yeulim 養廉
 yeulit 楊烈
 yeuliw 養料
@@ -148202,6 +148206,7 @@ yiguy  依據
 yigwa  衣櫃
 yigwa  依歸
 yigwah 英華
+yigwai 應為
 yigwen 應允
 yigwo  應和
 yigwon 英皇
@@ -150060,7 +150065,7 @@ yuebek 渝北
 yueben 愚笨
 yuebig 如冰
 yuebor 餘波
-yuebt  愚不
+yuebt  如不
 yueca  魚叉
 yuecan 漁產
 yuecee 魚池
@@ -183263,7 +183268,6 @@ paosll 炮聲隆隆
 paosll 砲聲隆隆
 paoslp 豹死留皮
 paotlm 拋頭露面
-paudyg 裒多益寡
 peibhd 皮薄餡多
 peidcd 皮帶傳動
 peifbm 皮膚表面
@@ -183638,6 +183642,7 @@ poutsc 抱頭鼠竄
 poutth 抱頭痛哭
 pouysg 泡洋塑膠
 pouywl 抱入懷裡
+powdyg 裒多益寡
 puhbsy 賠本生意
 puhfgc 培訓教材
 puhfgd 培訓基地
@@ -187439,6 +187444,7 @@ tewgfs 條件反射
 tewlco 條例草案
 tewlfm 條理分明
 tewljy 條理井然
+tewtcl 迢迢千里
 tewtfg 蜩螗沸羹
 tiadc  太阿倒持
 tibjw  太不像話
@@ -187700,7 +187706,6 @@ tiubsf 挑撥是非
 tiudyj 挑燈夜戰
 tiulsf 挑弄是非
 tiusgs 挑三揀四
-tiutcl 迢迢千里
 tiutgg 挑挑揀揀
 tiwcch 跳牆出去
 tiwcfh 跳出火坑
@@ -195716,6 +195721,7 @@ alyr   即高
 alyt   昂立
 alyu   即就
 alz    日中
+ama    日曆
 amam   星星
 amb    星月
 ambq   星眸
@@ -195746,7 +195752,6 @@ amli   星蟲
 amlj   星牌
 amlk   星史
 amm    日殖
-amm    日歷
 amm    日亞
 amme   星球
 ammf   星鴉
@@ -208010,6 +208015,7 @@ eoab   漢明
 eoaf   漢景
 eoao   漢闕
 eob    水禽
+eobe   漢服
 eobf   涿縣
 eobj   漢賊
 eobj   漢軍
@@ -215959,6 +215965,7 @@ hgll   重申
 hgln   重劃
 hglo   徵兆
 hglp   往北
+hgma   皇曆
 hgmb   街霸
 hgmc   街頭
 hgmc   重頭
@@ -215968,7 +215975,6 @@ hgmg   重壓
 hgmk   往天
 hgml   街面
 hgmm   重工
-hgmm   皇歷
 hgmp   垂死
 hgmr   重石
 hgms   重磅
@@ -223179,6 +223185,7 @@ iphw   能留
 iphy   能靠
 ipie   態度
 ipif   能為
+ipif   應為
 ipih   能參
 ipip   感應
 ipip   能憑
@@ -233440,6 +233447,7 @@ lwji   幅寬
 lwkb   帽帶
 lwkd   帽架
 lwl    中甲
+lwlm   幅畫
 lwm    中國
 lwmc   帽頭
 lwmc   袖頭
@@ -233565,6 +233573,7 @@ madb   醋桶
 madd   豬欄
 made   豬皮
 made   百樣
+madm   曆本
 mae    醋水
 maeb   百消
 maef   豬源
@@ -234599,6 +234608,7 @@ mell   夏川
 melp   憂患
 melt   球蟒
 melw   球帽
+mema   夏曆
 mema   破百
 memb   玻璃
 memc   破頭
@@ -234615,7 +234625,6 @@ memi   霞雲
 memi   破磚
 memj   破碎
 memk   夏天
-memm   夏歷
 memn   瑕瑜
 memr   破露
 memr   瑕玷
@@ -237502,7 +237511,6 @@ mmdl   雪柳
 mmdm   正本
 mmdm   工本
 mmdm   正極
-mmdm   歷本
 mmdm   三本
 mmdo   歷來
 mmdo   靈柩
@@ -242348,11 +242356,11 @@ nhir   陽台
 nhiu   弱視
 nhja   弱者
 nhll   陽川
+nhma   陽曆
 nhmc   矛頭
 nhmc   弱項
 nhmj   陽平
 nhml   陽面
-nhmm   陽歷
 nhmu   陽電
 nhn    弓箭
 nhnc   弱小
@@ -254204,6 +254212,7 @@ qkuu   拔出
 qkuu   摸出
 qkuu   奏出
 qkvb   撒嬌
+qkvd   奏樂
 qkvd   換好
 qkvi   契約
 qkvi   換約
@@ -270826,6 +270835,7 @@ vrly   如非
 vrm    如一
 vrmc   如願
 vrme   綺霞
+vrmf   如不
 vrmi   如雲
 vrmj   如醉
 vrml   如面
@@ -273050,7 +273060,6 @@ wpki   愚蠢
 wpks   思力
 wplp   愚忠
 wpmc   思琪
-wpmf   愚不
 wpmg   思理
 wpmg   恩雅
 wpmj   恩平
@@ -273265,6 +273274,7 @@ wrlb   點補
 wrlk   點數
 wrlm   點畫
 wrlr   回帖
+wrma   回曆
 wrmc   點頭
 wrmc   回頭
 wrme   回覆
@@ -273277,7 +273287,6 @@ wrmg   回雁
 wrmh   畸形
 wrmm   點醒
 wrmm   點靈
-wrmm   回歷
 wrmn   回到
 wrmn   點到
 wrmo   點歌
@@ -275899,6 +275908,7 @@ ygpm   雌性
 ygpr   主句
 ygpt   離世
 ygq    雜手
+ygq    誰？
 ygqa   逛拍
 ygqc   主責
 ygqe   雜技

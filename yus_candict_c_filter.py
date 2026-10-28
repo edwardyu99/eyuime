@@ -18,16 +18,20 @@ def filter_and_sort_file(input_path, output_path):
             tone = int(parts[2])
             # 若包含 rank 欄位，轉換為整數以進行數值排序；若無則設為 9999
             rank = int(parts[3]) if len(parts) >= 4 else 9999
-#符合條件行數: 38 行  rank<=300 
-#比變第地定電代對九見口去展在最求流了來裏命面平世手受四小水體頭同為會有又然用
-#符合條件行數: 75 行 rank<=301 rank<=3000  重碼：4006
-#丙秉並背貝呈錢才采賽弟帝豆鬥典吊兌否久景竟叫具巨系后喜豈亥祭走奏咒召眾契企喬瞿賴黎麗劉里吏另弄雷累裡呂某眉未名免夢每皮片死兆宋歲垂亭田台慧韋永右尤言堯
-            if code[0] not in ['n'] and tone > 1 \
-		and rank >= 1 and rank <= 300 and vowel in \
+            if code[0] not in ['n'] and tone in [2,3,5,6] \
+		and rank >= 301 and rank <= 3000 and vowel in \
 ['ei','oi','in','ai','au','iu','ui','ig','ug']:
 #            if code[0] not in ['n'] and tone == 4 \
 #and rank >= 1 and rank <= 3000 and vowel in \
 #['ey','oy','yn','ay','aw','iw','uy','yg','wg','ae','oe','ow','ew','uh','ng','mg']:
+#            if code[0] not in ['n'] and tone == 4 and vowel in \
+#['ei','oi','in','ai','au','iu','ui','ig','ug']:
+#符合條件行數: 21 行 tone == 4
+#弁呈奚兮求喬黎麗婁雷累夢平垂同韋爲尤酋言堯
+#符合條件行數: 38 行  tone > 1 rank <= 300
+#比變第地定電代對九見口去展在最求流了來裏命面平世手受四小水體頭同為會有又然用
+#符合條件行數: 63 行 rank<=301 rank<=3000  重碼：4006
+#丙秉並背貝錢才采賽弟帝豆鬥典吊兌否久景竟叫具巨系后喜豈亥祭走奏咒召眾契企瞿賴劉里吏另弄裡呂某眉未名免每皮片死兆宋歲亭田台慧永右
                 try:
                     parsed_records.append({
                         'code': code,
