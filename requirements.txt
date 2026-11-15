@@ -65,8 +65,10 @@ h5py
 hf-xet
 holidays
 httpcore
+httpcore2
 httpstan
 httpx
+httpx2
 huggingface-hub
 humanfriendly
 idna
@@ -202,6 +204,8 @@ pyside6
 pyside6
 pyside6-addons
 pyside6-essentials
+pyside6-pdf
+pyside6-webengine
 pytest
 pytest-timeout
 python-dateutil
@@ -263,6 +267,7 @@ trio
 trio-typing
 trio-websocket
 triton
+truststore
 typer
 typer-slim
 types-certifi

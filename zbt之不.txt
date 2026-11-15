@@ -1,0 +1,24 @@
+z      之
+ch     長
+jz     字
+oy     外
+sh     上
+sz     是
+
+z      之
+bt     不
+ch     長
+ft     法
+gg     工
+hg     行
+jg     中
+jz     字
+mn     民
+oy     外
+sh     上
+sm     心
+sn     新
+st     失
+sw     手
+sz     是
+yz     易
