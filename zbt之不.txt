@@ -1,24 +1,32 @@
 z      之
-ch     長
 jz     字
-oy     外
-sh     上
 sz     是
+yz     易
 
-z      之
+jt     節
+mt     物
+kud    決
+sud    說
+yud    越
+
+mn     民
+sk     色
+sm     心
+sn     新
+st     失
+sw     手
+
 bt     不
 ch     長
 ft     法
 gg     工
 hg     行
 jg     中
-jz     字
 mn     民
-oy     外
 sh     上
+sk     色
 sm     心
 sn     新
 st     失
 sw     手
-sz     是
 yz     易

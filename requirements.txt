@@ -3,6 +3,7 @@ ai-edge-litert
 aiohappyeyeballs
 aiohttp
 annotated-doc
+annotated-types
 anyio
 argon2-cffi
 argon2-cffi-bindings
@@ -114,6 +115,7 @@ keras-tuner
 kiwisolver
 kt-legacy
 lark
+lazy-importer
 libclang
 llvmlite
 logistro
@@ -183,6 +185,7 @@ platformdirs
 plotext
 plotille
 plotly
+pluggy
 prometheus-client
 promise
 prompt-toolkit
@@ -196,6 +199,8 @@ py
 pyaml
 pyarrow
 pycparser
+pydantic
+pydantic-core
 pygments
 pymeeus
 pyparsing
@@ -274,6 +279,7 @@ types-certifi
 types-python-dateutil
 types-urllib3
 typing-extensions
+typing-inspection
 tzdata
 undetected-chromedriver
 uri-template
