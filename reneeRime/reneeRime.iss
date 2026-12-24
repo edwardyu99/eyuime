@@ -37,7 +37,7 @@ Source: "default.custom.yaml"; DestDir: "{app}"; Flags: ignoreversion
 Source: "renee.ico"; DestDir: "{app}"; Flags: ignoreversion
 
 ; --- 小狼毫安裝檔打包 ---
-Source: "weasel-0.17.4.0-installer.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "weasel-0.18.0.0-installer.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 ; --- 輔助工具與腳本 ---
 Source: "inuse.exe"; DestDir: "{win}"; Flags: ignoreversion
@@ -52,7 +52,7 @@ Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\RunOnce"; \
 
 [Run]
 ; 1. 靜默安裝小狼毫引擎並等待完成
-Filename: "{app}\weasel-0.17.4.0-installer.exe"; Parameters: "/S"; Flags: waituntilterminated
+Filename: "{app}\weasel-0.18.0.0-installer.exe"; Parameters: "/S"; Flags: waituntilterminated
 ; 2. 安裝完成後，執行複製檔案
 Filename: "{app}\reneecopyrime.bat"; Flags: runhidden
 ; 3. 觸發小狼毫重新部署
